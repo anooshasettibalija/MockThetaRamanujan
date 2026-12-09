@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+title: "mocktheta-lean: a Lean 4 formalization of Ramanujan's mock theta functions and his conditions (R1)-(R3)"
+version: "1.1.0"
+date-released: "2026-12-08"
+license: Apache-2.0
+type: software
+authors:
+  - given-names: "Anoosha"
+    family-names: "Settibalija"
+keywords:
+  - Lean 4
+  - Mathlib
+  - formalization
+  - mock theta functions
+  - harmonic Maass forms
+abstract: >-
+  A Lean 4 / Mathlib formalization of a blueprint-style document on Ramanujan's
+  mock theta functions (included in docs/blueprint):
+  Appell-Lerch sums, indefinite theta series, the third, fifth and seventh order
+  functions, the Bailey chain, Hickerson's proof of the mock theta conjectures,
+  harmonic Maass forms, and Ramanujan's conditions (R1)-(R3) for all seventeen
+  functions. The mathematical text and the Lean code were produced with AI models; see AUTHORS.md and README.md.

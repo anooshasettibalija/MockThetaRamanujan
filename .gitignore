@@ -1,0 +1,16 @@
+# Lake build output and downloaded dependencies
+/.lake/
+*.olean
+*.ilean
+*.trace
+# Editor / OS files
+.DS_Store
+*.swp
+*~
+.vscode/
+# Python
+__pycache__/
+*.pyc
+# Local environment files
+.env
+.env.*
